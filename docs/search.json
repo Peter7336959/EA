@@ -2,9 +2,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "news",
+    "title": "404",
     "section": "",
-    "text": "115.03.01 美國OSHA官方公告-鋰離子電池危害評估與控制\n\n\n115.02.26 一名工人因接觸有毒膠水死亡，維修公司被罰款40萬英鎊\n\n\n115.02.26 鋰電池危害辨識、評估與控制 (含緊急應變) 建議\n\n\n114.12.07 職安法修正(114.12.19 ，施行日期: 由行政院定之)\n\n\n\n職安法罰則比較(新修）\n\n\n\n\n\n\n Back to top"
+    "text": "title: This is not the page you’re looking for.\nThe page you requested cannot be found (perhaps it was moved or renamed).\n\n\n\n\n\n\nWarning建議找尋其他相關網站資訊\n\n\n\n\n1. 職安署\n\n\n2. 勞動法令查詢系統\n\n\n3. AIHA Exposure Risk Assessment\n\n\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "index.html#why-modeling2",
@@ -3230,8 +3230,8 @@
     "objectID": "EAD.html#course-outline",
     "href": "EAD.html#course-outline",
     "title": "Exposure Risk Decisions",
-    "section": "Course Outline",
-    "text": "Course Outline\n\n1A: Exposure Variability and the Importance of Using Statistics to Improve Judgements 暴露變異性與使用統計學改善判斷的重要性\n1B: Rules of Thumb for Interpreting Exposure Monitoring Data 解釋暴露監測數據的經驗法則\n2: Introduction to Bayesian Statistical Approaches and Their Advantages 貝氏統計方法介紹及其優勢\n3A: Free Bayesian Statistical Tools: IHDA Student Edition 免費的貝氏統計工具示範：IHDA 學生\n3B: Free Bayesian Statistical Tools: Expostats 免費的貝氏統計工具示範：Expostats\n3C: Introduction to IHSTAT_Bayes™ IHSTAT_Bayes™ 軟體簡介\n4: Implementing AIHA Strategy Using Statistical Tools: Examples 使用統計工具實施 AIHA 策略之範例\nMaking Accurate Exposure Risk Decisions Practice Questions 做出準確暴露風險決策練習",
+    "section": "",
+    "text": "1A: Exposure Variability and the Importance of Using Statistics to Improve Judgements 暴露變異性與使用統計學改善判斷的重要性\n1B: Rules of Thumb for Interpreting Exposure Monitoring Data 解釋暴露監測數據的經驗法則\n2: Introduction to Bayesian Statistical Approaches and Their Advantages 貝氏統計方法介紹及其優勢\n3A: Free Bayesian Statistical Tools: IHDA Student Edition 免費的貝氏統計工具示範：IHDA 學生\n3B: Free Bayesian Statistical Tools: Expostats 免費的貝氏統計工具示範：Expostats\n3C: Introduction to IHSTAT_Bayes™ IHSTAT_Bayes™ 軟體簡介\n4: Implementing AIHA Strategy Using Statistical Tools: Examples 使用統計工具實施 AIHA 策略之範例\nMaking Accurate Exposure Risk Decisions Practice Questions 做出準確暴露風險決策練習",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -3311,7 +3311,7 @@
     "href": "EAD.html#決策統計量-decision-statistic",
     "title": "Exposure Risk Decisions",
     "section": "1.2 決策統計量 (Decision Statistic)？",
-    "text": "1.2 決策統計量 (Decision Statistic)？\n\n低估或高估暴露會怎樣？ Who should care?\nEA前先定義：什麼樣的暴露情況是「可接受的」？ 這就是「決策統計量」。\nQ1：假設一位員工每年工作 100 天。如果你在這 100 天都進行個人暴露採樣，你認為在「不戴呼吸防護具」的情況下，一年中有多少天暴露超過 OEL 是可以接受的？\n\n選項：1) 0、 2) 1、 3) 5、 4) 10、 5) 25、 6) 50\nWHY？ 在統計學上，多數專業人員的共識是：不超過 5 天（即 5%） 超過 OEL。\n\n這對應的是 95th 百分位數 （\\(X_{95}\\)）： 95% 的暴露值都低於 OEL。\n\n\n\n\n現實狀況：在多數工業衛生實務中，實際能採集的樣本數通常遠少於 100 個 (Usual Number of Samples &lt;&lt; 100)。這種小樣本的情況，會對我們估計整體暴露狀況（特別是估算第 95 百分位數時）帶來極大的「不確定性 (Uncertainty)」。",
+    "text": "1.2 決策統計量 (Decision Statistic)？\n\n\n低估或高估暴露會怎樣？ Who should care?\nEA前先定義：什麼樣的暴露情況是「可接受的」？ 這就是「決策統計量」。\nQ1：假設一位員工每年工作 100 天。如果你在這 100 天都進行個人暴露採樣，你認為在「不戴呼吸防護具」的情況下，一年中有多少天暴露超過 OEL 是可以接受的？\n\n選項：1) 0、 2) 1、 3) 5、 4) 10、 5) 25、 6) 50\nWHY？ 在統計學上，多數專業人員的共識是：不超過 5 天（即 5%） 超過 OEL。\n\n這對應的是 95th 百分位數 （X_{95}）： 95% 的暴露值都低於 OEL。\n\n\n\n\n\n\n現實狀況：在多數工業衛生實務中，實際能採集的樣本數通常遠少於 100 個 (Usual Number of Samples &lt;&lt; 100)。這種小樣本的情況，會對我們估計整體暴露狀況（特別是估算第 95 百分位數時）帶來極大的「不確定性 (Uncertainty)」。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -3321,7 +3321,7 @@
     "href": "EAD.html#決策統計量-decision-statistic-續",
     "title": "Exposure Risk Decisions",
     "section": "1.2 決策統計量 (Decision Statistic) (續)",
-    "text": "1.2 決策統計量 (Decision Statistic) (續)\n\n界定決策的信心水準\nQ：面對不確定性，你對自己的判斷有多大的把握（確定程度）？\n\n選項：1) 100% 確定、 2) 99%、 3) 95%、 4) 90%、 5) 70%、 6) 50%。\nWHY？ 實務上不可能 100% 確定，但專業共識是追求 95% 的信心水準。\n\n\n最終決策統計量：(判斷基準)\n\n「至少有 95% 的信心，確信真正的暴露值 \\(X_{95}\\) &lt; OEL。」",
+    "text": "1.2 決策統計量 (Decision Statistic) (續)\n\n界定決策的信心水準\nQ：面對不確定性，你對自己的判斷有多大的把握（確定程度）？\n\n選項：1) 100% 確定、 2) 99%、 3) 95%、 4) 90%、 5) 70%、 6) 50%。\nWHY？ 實務上不可能 100% 確定，但專業共識是追求 95% 的信心水準。\n\n\n\n最終決策統計量：(判斷基準)\n\n「至少有 95% 的信心，確信真正的暴露值 X_{95} &lt; OEL。」",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -3351,7 +3351,7 @@
     "href": "EAD.html#暴露變異性-exposure-variability",
     "title": "Exposure Risk Decisions",
     "section": "1.4 暴露變異性 (Exposure Variability)",
-    "text": "1.4 暴露變異性 (Exposure Variability)\n\n實務問題：暴露高變異性 + 非常少的樣本數\n\n決策風險高：用極少數的樣本去推估高度變異的母體，誤差風險極高。\n\n暴露變異性：員工每天的暴露量高度變動。如果一年工作 250 天，通常我們只能抽樣極少數的天數（例如 5 個樣本，僅能看見 2% 的暴露情況），這使得掌握整體暴露實態非常困難。\n為解決只看到 2% 數據的困境，採用推論統計學 (Inferential Statistics)。但仍須留意：樣本代表性、測量數據品質、統計推論方法。",
+    "text": "1.4 暴露變異性 (Exposure Variability)\n\n\n實務問題：暴露高變異性 + 非常少的樣本數\n\n決策風險高：用極少數的樣本去推估高度變異的母體，誤差風險極高。\n\n暴露變異性：員工每天的暴露量高度變動。如果一年工作 250 天，通常我們只能抽樣極少數的天數（例如 5 個樣本，僅能看見 2% 的暴露情況），這使得掌握整體暴露實態非常困難。\n為解決只看到 2% 數據的困境，採用推論統計學 (Inferential Statistics)。但仍須留意：樣本代表性、測量數據品質、統計推論方法。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -3361,7 +3361,7 @@
     "href": "EAD.html#對數常態分布-lognormal-distribution",
     "title": "Exposure Risk Decisions",
     "section": "1.5 對數常態分布 (Lognormal Distribution)",
-    "text": "1.5 對數常態分布 (Lognormal Distribution)\n\n統計學家 George E. P. Box ：「所有的模型都是錯的，但有些是有用的」。\n推論統計學：利用「已經看到」的極少量樣本，結合數據潛在分布形狀(假設數據符合對數常態分布)，推估整個 SEG 母體暴露實態。\n對數常態分布：過去數十年的研究顯示，職業暴露數據通常呈現「對數常態分布 」。主要參數：幾何平均數 (GM)和幾何標準差 (GSD)。\n實務作法 ：有正式的統計檢定可用(檢定力低)，亦可用對數機率圖視覺檢查。\n不符合怎麼辦？：如果在分析前發現數據不符合對數常態分布，必須回頭檢視您的「相似暴露族群 (SEG)」設定是否合理，或數據有誤差等。",
+    "text": "1.5 對數常態分布 (Lognormal Distribution)\n\n\n統計學家 George E. P. Box ：「所有的模型都是錯的，但有些是有用的」。\n推論統計學：利用「已經看到」的極少量樣本，結合數據潛在分布形狀(假設數據符合對數常態分布)，推估整個 SEG 母體暴露實態。\n對數常態分布：過去數十年的研究顯示，職業暴露數據通常呈現「對數常態分布 」。主要參數：幾何平均數 (GM)和幾何標準差 (GSD)。\n實務作法 ：有正式的統計檢定可用(檢定力低)，亦可用對數機率圖視覺檢查。\n不符合怎麼辦？：如果在分析前發現數據不符合對數常態分布，必須回頭檢視您的「相似暴露族群 (SEG)」設定是否合理，或數據有誤差等。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4008,7 +4008,10 @@
     "href": "EAD.html",
     "title": "Exposure Risk Decisions",
     "section": "",
-    "text": "做出準確的暴露風險決策\n\n\n\n1A: Exposure Variability and the Importance of Using Statistics to Improve Judgements 暴露變異性與使用統計學改善判斷的重要性\n1B: Rules of Thumb for Interpreting Exposure Monitoring Data 解釋暴露監測數據的經驗法則\n2: Introduction to Bayesian Statistical Approaches and Their Advantages 貝氏統計方法介紹及其優勢\n3A: Free Bayesian Statistical Tools: IHDA Student Edition 免費的貝氏統計工具示範：IHDA 學生\n3B: Free Bayesian Statistical Tools: Expostats 免費的貝氏統計工具示範：Expostats\n3C: Introduction to IHSTAT_Bayes™ IHSTAT_Bayes™ 軟體簡介\n4: Implementing AIHA Strategy Using Statistical Tools: Examples 使用統計工具實施 AIHA 策略之範例\nMaking Accurate Exposure Risk Decisions Practice Questions 做出準確暴露風險決策練習\n\n\n\n\n\n掌握數據特性 (對數常態分布的)\n認識傳統與貝氏（Bayesian）統計工具\n提升暴露評估判斷"
+    "text": "做出準確的暴露風險決策\n\n\n\n1A: Exposure Variability and the Importance of Using Statistics to Improve Judgements 暴露變異性與使用統計學改善判斷的重要性\n1B: Rules of Thumb for Interpreting Exposure Monitoring Data 解釋暴露監測數據的經驗法則\n2: Introduction to Bayesian Statistical Approaches and Their Advantages 貝氏統計方法介紹及其優勢\n3A: Free Bayesian Statistical Tools: IHDA Student Edition 免費的貝氏統計工具示範：IHDA 學生\n3B: Free Bayesian Statistical Tools: Expostats 免費的貝氏統計工具示範：Expostats\n3C: Introduction to IHSTAT_Bayes™ IHSTAT_Bayes™ 軟體簡介\n4: Implementing AIHA Strategy Using Statistical Tools: Examples 使用統計工具實施 AIHA 策略之範例\nMaking Accurate Exposure Risk Decisions Practice Questions 做出準確暴露風險決策練習\n\n\n\n\n\n掌握數據特性 (對數常態分布的)\n認識傳統與貝氏（Bayesian）統計工具\n提升暴露評估判斷",
+    "crumbs": [
+      "EAD_AIHA"
+    ]
   },
   {
     "objectID": "index1.html",
@@ -4185,8 +4188,8 @@
     "objectID": "EAD.html#課程重點與學習成果",
     "href": "EAD.html#課程重點與學習成果",
     "title": "Exposure Risk Decisions",
-    "section": "課程重點與學習成果",
-    "text": "課程重點與學習成果\n\n掌握數據特性 (對數常態分布的)\n認識傳統與貝氏（Bayesian）統計工具\n提升暴露評估判斷",
+    "section": "",
+    "text": "掌握數據特性 (對數常態分布的)\n認識傳統與貝氏（Bayesian）統計工具\n提升暴露評估判斷",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4217,7 +4220,7 @@
     "href": "EAD.html#插曲即時監測或直讀式儀器介入",
     "title": "Exposure Risk Decisions",
     "section": "1.6 插曲：即時監測或直讀式儀器介入",
-    "text": "1.6 插曲：即時監測或直讀式儀器介入\n\n問問AI如何？\n\n\n\n\n\n\n\nPrompt\n\n\nQ1：隨著科技進步，若使用直讀式儀器監測或即時偵測設備，且時間解析度可以到秒或分，紀錄便可完整呈現整天每天的暴露，這樣不是可以完整呈現變異性，且樣本數夠，這不就可以真實呈現人員或SEG的暴露實態？\nQ2：如果把直讀式儀器測值的時間解析度，調整為8小TWA加權，或是15分鐘的STEL，這樣連續測定250天， 還有你上述說的自相關或是不符對數常態分布等等問題？\n\n\n\nAI say…..\n\n不再是「推論」，而是「普查 (Census)」，不需要算 UTL。\n若要計算 STEL，應該取「不重疊的 15 分鐘區間」（例如 8:00~8:15, 8:15~8:30…），這樣每一筆 STEL 數據才會相互獨立。\n你認為呢？🤪",
+    "text": "1.6 插曲：即時監測或直讀式儀器介入\n\n問問AI如何？\n\n\n\n\n\n\n\nNotePrompt\n\n\n\nQ1：隨著科技進步，若使用直讀式儀器監測或即時偵測設備，且時間解析度可以到秒或分，紀錄便可完整呈現整天每天的暴露，這樣不是可以完整呈現變異性，且樣本數夠，這不就可以真實呈現人員或SEG的暴露實態？\nQ2：如果把直讀式儀器測值的時間解析度，調整為8小TWA加權，或是15分鐘的STEL，這樣連續測定250天， 還有你上述說的自相關或是不符對數常態分布等等問題？\n\n\n\nAI say…..\n\n\n不再是「推論」，而是「普查 (Census)」，不需要算 UTL。\n若要計算 STEL，應該取「不重疊的 15 分鐘區間」（例如 8:00~8:15, 8:15~8:30…），這樣每一筆 STEL 數據才會相互獨立。\n你認為呢？🤪",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4227,7 +4230,7 @@
     "href": "EAD.html#推論統計",
     "title": "Exposure Risk Decisions",
     "section": "1.7 推論統計",
-    "text": "1.7 推論統計\n\n點估計：利用 GM 和 GSD 來計算出\\(X_{95}\\)的最佳估計值。\n量化不確定性：計算\\(X_{95}\\)的上限容忍極限 (UTL95%,95%)。\n\n如果UTL &lt; OEL，表示有超過 95% 的信心認定整體暴露情況未超標。\n\n推論母體過程中的潛在誤差與挑戰\n\n採樣規劃不當（未隨機、未涵蓋所有作業狀況）\n樣本數不足（導致統計檢定力不足）\n數據處理不當（如未正確處理未檢出值、異常值）\n統計方法錯誤（如未檢驗數據是否符合對數常態分佈）\nSEG 分類錯誤（將不同暴露特性的作業合併在一起）",
+    "text": "1.7 推論統計\n\n\n點估計：利用 GM 和 GSD 來計算出X_{95}的最佳估計值。\n量化不確定性：計算X_{95}的上限容忍極限 (UTL95%,95%)。\n\n如果UTL &lt; OEL，表示有超過 95% 的信心認定整體暴露情況未超標。\n\n推論母體過程中的潛在誤差與挑戰\n\n採樣規劃不當（未隨機、未涵蓋所有作業狀況）\n樣本數不足（導致統計檢定力不足）\n數據處理不當（如未正確處理未檢出值、異常值）\n統計方法錯誤（如未檢驗數據是否符合對數常態分佈）\nSEG 分類錯誤（將不同暴露特性的作業合併在一起）",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4237,7 +4240,7 @@
     "href": "EAD.html#關鍵參數-對數常態分布",
     "title": "Exposure Risk Decisions",
     "section": "1.8 關鍵參數 (對數常態分布)",
-    "text": "1.8 關鍵參數 (對數常態分布)\n\n幾何平均數 (Geometric Mean, GM)\n幾何標準差 (Geometric Standard Deviation, GSD)\n計算 GM 與 GSD？ (建議用軟體😇)\n\n\n\n\n\n\n\n提醒\n\n\n進行統計分析前，要先檢查暴露數據是否符合對數常態分佈。",
+    "text": "1.8 關鍵參數 (對數常態分布)\n\n幾何平均數 (Geometric Mean, GM)\n幾何標準差 (Geometric Standard Deviation, GSD)\n計算 GM 與 GSD？ (建議用軟體😇)\n\n\n\n\n\n\n\nImportant提醒\n\n\n\n進行統計分析前，要先檢查暴露數據是否符合對數常態分佈。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4247,7 +4250,7 @@
     "href": "EAD.html#使用統計工具解釋資料",
     "title": "Exposure Risk Decisions",
     "section": "1.9 使用統計工具解釋資料",
-    "text": "1.9 使用統計工具解釋資料\n使用免費的傳統統計工具（如 AIHA 提供的 IHSTAT）\n\n輸入資料：輸入監測數據。\n評估適配度：圖表檢查數據是否符合對數常態假設。\n檢視統計數據：\\(X{95}\\)、\\(X{95}\\) UCL 與 OEL 比較。\n評級與不確定性：\n\n管理分級：判斷 \\(X{95}\\) 落在 AIHA 哪一個控制類別中。\n不確定性：根據 \\(X{95}\\) UCL 評估，如果 UCL 跨越超過 2 個類別，代表「低確定性」；跨越 1 個類別為「中確定性」；落在同一個類別內則為「高確定性」。\n\n記錄與建議：記錄結果並建議相應的控制措施或後續採樣計畫。",
+    "text": "1.9 使用統計工具解釋資料\n使用免費的傳統統計工具（如 AIHA 提供的 IHSTAT）\n\n\n輸入資料：輸入監測數據。\n評估適配度：圖表檢查數據是否符合對數常態假設。\n檢視統計數據：X{95}、X{95} UCL 與 OEL 比較。\n評級與不確定性：\n\n管理分級：判斷 X{95} 落在 AIHA 哪一個控制類別中。\n不確定性：根據 X{95} UCL 評估，如果 UCL 跨越超過 2 個類別，代表「低確定性」；跨越 1 個類別為「中確定性」；落在同一個類別內則為「高確定性」。\n\n記錄與建議：記錄結果並建議相應的控制措施或後續採樣計畫。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4264,7 +4267,7 @@
     "href": "EAD.html#資料分析與解釋的步驟",
     "title": "Exposure Risk Decisions",
     "section": "1.10 資料分析與解釋的步驟",
-    "text": "1.10 資料分析與解釋的步驟\n\n先確實執行一個完善的監測計畫，包含：已定義好決策統計值、明確的相似暴露族群 (SEG)、適當的 OEL、以及有效的採樣與分析方法等。\n輸入數據 (合適的統計工具，如 IHSTAT）\n評估適配度 (是否符合假設的統計模型，即對數常態分布）\n檢視統計數據\n指定最終管理分級與確定性水準\n記錄分析與建議",
+    "text": "1.10 資料分析與解釋的步驟\n\n\n先確實執行一個完善的監測計畫，包含：已定義好決策統計值、明確的相似暴露族群 (SEG)、適當的 OEL、以及有效的採樣與分析方法等。\n輸入數據 (合適的統計工具，如 IHSTAT）\n評估適配度 (是否符合假設的統計模型，即對數常態分布）\n檢視統計數據\n指定最終管理分級與確定性水準\n記錄分析與建議",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4284,7 +4287,7 @@
     "href": "EAD.html#處理低於偵測極限的數據-censored-data",
     "title": "Exposure Risk Decisions",
     "section": "1.12 處理低於偵測極限的數據 (Censored Data)",
-    "text": "1.12 處理低於偵測極限的數據 (Censored Data)\n\n當有採樣數據低於偵測極限 (Limit of Detection, LOD) 時，稱為「受限數據 (Censored Data)」\n錯誤作法：將未檢出數據直接從分析中刪除，或直接用偵測極限值來代替。(絕對不要)\n正確作法：在計畫階段應盡量確保 LOD 低於 OEL 的 10%。對於資料分析，若樣本數少且受限比例低，可使用簡單替代法（將 LOD 除以 2​，即 DL/1.414）來替代該數據。對於較複雜或受限比例高的數據，則建議使用最大概似估計法 (MLE) 或貝氏分析 (BDA) 等更進階的工具。",
+    "text": "1.12 處理低於偵測極限的數據 (Censored Data)\n\n\n當有採樣數據低於偵測極限 (Limit of Detection, LOD) 時，稱為「受限數據 (Censored Data)」\n錯誤作法：將未檢出數據直接從分析中刪除，或直接用偵測極限值來代替。(絕對不要)\n正確作法：在計畫階段應盡量確保 LOD 低於 OEL 的 10%。對於資料分析，若樣本數少且受限比例低，可使用簡單替代法（將 LOD 除以 2​，即 DL/1.414）來替代該數據。對於較複雜或受限比例高的數據，則建議使用最大概似估計法 (MLE) 或貝氏分析 (BDA) 等更進階的工具。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4301,7 +4304,7 @@
     "href": "EAD.html#處理受限資料之原則",
     "title": "Exposure Risk Decisions",
     "section": "1.13 處理受限資料之原則",
-    "text": "1.13 處理受限資料之原則\n\n可做的事 (Do)：\n\n做好採樣規劃：在規劃階段就盡可能減少未檢出數據發生的可能性與其影響。\n確保足夠低的偵測極限：致力於讓檢測方法的 LOD 低於職業暴露容許標準（OEL）的 10%。\n請實驗室提供 LOD：分析時，要求偵測極限（LOD）數值， LOD 通常比定量極限（LOQ）低得多。\n\n不做的事 (Don’t)：\n\n不要刪除數據：會嚴重低估暴露風險。\n不要直接代入偵測極限值：傳統統計直接用原始的 LOD 數值（例如將 &lt;5 直接代入 5）來進行常態分布運算，這會扭曲估計結果。",
+    "text": "1.13 處理受限資料之原則\n\n\n可做的事 (Do)：\n\n做好採樣規劃：在規劃階段就盡可能減少未檢出數據發生的可能性與其影響。\n確保足夠低的偵測極限：致力於讓檢測方法的 LOD 低於職業暴露容許標準（OEL）的 10%。\n請實驗室提供 LOD：分析時，要求偵測極限（LOD）數值， LOD 通常比定量極限（LOQ）低得多。\n\n不做的事 (Don’t)：\n\n不要刪除數據：會嚴重低估暴露風險。\n不要直接代入偵測極限值：傳統統計直接用原始的 LOD 數值（例如將 &lt;5 直接代入 5）來進行常態分布運算，這會扭曲估計結果。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4376,7 +4379,7 @@
     "href": "EAD.html#回顧",
     "title": "Exposure Risk Decisions",
     "section": "1.14 回顧",
-    "text": "1.14 回顧\n資料分析與解釋五大步驟 (EA報告用)\n\n監測數據輸入至合適的統計分析工具\n評估適配度\n檢視敘述與推論統計數據\n指定管理分級與確定性水準\n記錄分析與建議\n\n\n若決策屬於「低確定性」（代表樣本數太少、誤差極大），即便評級落在安全的 Category 2，也應該適當提出追加採樣的行動建議，以收集更多數據來減少統計不確定性。",
+    "text": "1.14 回顧\n\n資料分析與解釋五大步驟 (EA報告用)\n\n\n監測數據輸入至合適的統計分析工具\n評估適配度\n檢視敘述與推論統計數據\n指定管理分級與確定性水準\n記錄分析與建議\n\n\n若決策屬於「低確定性」（代表樣本數太少、誤差極大），即便評級落在安全的 Category 2，也應該適當提出追加採樣的行動建議，以收集更多數據來減少統計不確定性。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4386,7 +4389,7 @@
     "href": "EAD.html#解釋暴露監測數據的經驗法則",
     "title": "Exposure Risk Decisions",
     "section": "1.15 解釋暴露監測數據的經驗法則",
-    "text": "1.15 解釋暴露監測數據的經驗法則\nRules of Thumb for 暴露資料\n\n經驗法則能幫助OH在面對極少量監測數據時，不用依靠軟體，就能快速估算出管理分級。\n經驗法則的數學原理 (對數常態分布)\n\n\\(X_{95}=GM * GSD^{1.645}\\)\nGSD = 1.5（低變異）：倍數為 1.95（約2）， GSD = 2.0：倍數為 3.13\nGSD = 2.5（中變異）：倍數為 4.51（約4）， GSD = 3.0（高變異）：倍數為 6.09（約6倍）\n\nFor low n: If any measurement &gt; OEL then Category 4: 95%ile &gt; OEL",
+    "text": "1.15 解釋暴露監測數據的經驗法則\n\nRules of Thumb for 暴露資料\n\n\n經驗法則能幫助OH在面對極少量監測數據時，不用依靠軟體，就能快速估算出管理分級。\n經驗法則的數學原理 (對數常態分布)\n\nX_{95}=GM * GSD^{1.645}\nGSD = 1.5（低變異）：倍數為 1.95（約2）， GSD = 2.0：倍數為 3.13\nGSD = 2.5（中變異）：倍數為 4.51（約4）， GSD = 3.0（高變異）：倍數為 6.09（約6倍）\n\nFor low n: If any measurement &gt; OEL then Category 4: 95%ile &gt; OEL",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4460,7 +4463,7 @@
     "href": "EAD.html#bda概念general-approach",
     "title": "Exposure Risk Decisions",
     "section": "2.3 BDA概念(General Approach)",
-    "text": "2.3 BDA概念(General Approach)\n\n第一步：「定義可能對數常態暴露輪廓的宇宙 (Universe)」\n\n不直接從樣本去算，而是先定義出一個由無數種可能符合對數常態分布之暴露輪廓所組成的Universe。\n\n參數的組合 (each GM, GSD -&gt; one 95%ile)。\n真實的現場暴露是屬於這無數條曲線中的一條。\n\n\n步驟二 ：拿實際採集到的監測數據，去計算數據來自於該宇宙中每一個暴露輪廓的概似值(Likelihood)。\n\n已經觀察到一組數據，某個模型參數能夠解釋這批數據的程度。(已知結果，反推原因)\n\n概似函數：把不同的參數帶入計算，看每個參數對現有數據對應的可能性。\n最大概似估计 (MLE)：尋找能讓概似值達到最高點的那個參數，這被視為對真實暴露情況的最佳猜測。(不一定唯一，也不一定存在) (解釋1？ 解釋2)",
+    "text": "2.3 BDA概念(General Approach)\n\n\n第一步：「定義可能對數常態暴露輪廓的宇宙 (Universe)」\n\n不直接從樣本去算，而是先定義出一個由無數種可能符合對數常態分布之暴露輪廓所組成的Universe。\n\n參數的組合 (each GM, GSD -&gt; one 95%ile)。\n真實的現場暴露是屬於這無數條曲線中的一條。\n\n\n步驟二 ：拿實際採集到的監測數據，去計算數據來自於該宇宙中每一個暴露輪廓的概似值(Likelihood)。\n\n已經觀察到一組數據，某個模型參數能夠解釋這批數據的程度。(已知結果，反推原因)\n\n概似函數：把不同的參數帶入計算，看每個參數對現有數據對應的可能性。\n最大概似估计 (MLE)：尋找能讓概似值達到最高點的那個參數，這被視為對真實暴露情況的最佳猜測。(不一定唯一，也不一定存在) (解釋1？ 解釋2)",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4490,7 +4493,7 @@
     "href": "EAD.html#case1.2-案例演練",
     "title": "Exposure Risk Decisions",
     "section": "Case1.2 案例演練",
-    "text": "Case1.2 案例演練\n一組實際的受限數據範例（8, 25, &lt;5, 10, &lt;3, 7, 11），請使用工具進行暴露評估與建議。",
+    "text": "Case1.2 案例演練\n\n一組實際的受限數據範例（8, 25, &lt;5, 10, &lt;3, 7, 11），請使用工具進行暴露評估與建議。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4540,7 +4543,7 @@
     "href": "EAD.html#case2.3-案例演練",
     "title": "Exposure Risk Decisions",
     "section": "Case2.3 案例演練",
-    "text": "Case2.3 案例演練\nRPE選擇？\n\n將輸入工具中的 OEL 替換為「APF (指定防護係數) × OEL」\n\nCategory 4：戴上PRE後，勞工暴露量仍APF的機率(likelihood。\n\n個案：OEL=1 ppm，採樣值 0.99, 0.50, 2.0 ppm。\n請針對以下條件，評估呼吸防護是否足夠？\n\n選用 APF = 10。\n選用 APF = 50。",
+    "text": "Case2.3 案例演練\n\nRPE選擇？\n\n將輸入工具中的 OEL 替換為「APF (指定防護係數) × OEL」\n\nCategory 4：戴上PRE後，勞工暴露量仍APF的機率(likelihood。\n\n個案：OEL=1 ppm，採樣值 0.99, 0.50, 2.0 ppm。\n請針對以下條件，評估呼吸防護是否足夠？\n\n選用 APF = 10。\n選用 APF = 50。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4570,7 +4573,7 @@
     "href": "EAD.html#小結",
     "title": "Exposure Risk Decisions",
     "section": "2.8 小結",
-    "text": "2.8 小結\n貝氏統計優勢\n\n更直覺的暴露與不確定性描繪\n易進行溝通\n極佳的小樣本評估能力（包括 n=1）\n高效處理受限（未檢出）數據\n\n第2章結束",
+    "text": "2.8 小結\n\n貝氏統計優勢\n\n\n更直覺的暴露與不確定性描繪\n易進行溝通\n極佳的小樣本評估能力（包括 n=1）\n高效處理受限（未檢出）數據\n\n\n\n\n第2章結束",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4580,7 +4583,7 @@
     "href": "EAD.html#free-bayesian-statistical-tools",
     "title": "Exposure Risk Decisions",
     "section": "Free Bayesian Statistical Tools",
-    "text": "Free Bayesian Statistical Tools\nRef: Free Bayesian Statistical Tools, Paul Hewett PhD CIH FIOH, Exposure Assessment Solutions, Inc.\n\n3.1 IHDA Student Edition\n3.2 Expostats\n3.3 IHSTAT_Bayes™",
+    "text": "Free Bayesian Statistical Tools\n\nRef: Free Bayesian Statistical Tools, Paul Hewett PhD CIH FIOH, Exposure Assessment Solutions, Inc.\n\n3.1 IHDA Student Edition\n3.2 Expostats\n3.3 IHSTAT_Bayes™",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4597,7 +4600,7 @@
     "href": "EAD.html#case-3.1-案例演練",
     "title": "Exposure Risk Decisions",
     "section": "Case 3.1 案例演練",
-    "text": "Case 3.1 案例演練\n使用IHDA工具，進行EA、管理分級與建議\n\nnon-informative prior\n\nOEL=0.2 mg/m3 ，n = 4， x = {0.015, 0.008, 0.006, 0.016}\nOEL=1 ppm， n = 1， x = 0.05 ppm\n\ninformative prior\n\nOEL=1 ppm， n = 3， x = {0.25, 0.50, 1.00}\ndata as above, what RPE is suitable (APF)?",
+    "text": "Case 3.1 案例演練\n\n使用IHDA工具，進行EA、管理分級與建議\n\nnon-informative prior\n\nOEL=0.2 mg/m3 ，n = 4， x = {0.015, 0.008, 0.006, 0.016}\nOEL=1 ppm， n = 1， x = 0.05 ppm\n\ninformative prior\n\nOEL=1 ppm， n = 3， x = {0.25, 0.50, 1.00}\ndata as above, what RPE is suitable (APF)?",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4607,7 +4610,7 @@
     "href": "EAD.html#case-3.2-案例演練",
     "title": "Exposure Risk Decisions",
     "section": "Case 3.2 案例演練",
-    "text": "Case 3.2 案例演練\nQ：數據顯示與判讀？\n\n\n根據此概似機率決策圖(Likelihood decision chart), 以下哪個陳述是對的？\n\n66% 的暴露值介於OEL的10% ~50%？\n有66% 機率，暴露值的95%ile介於OEL的10% ~50%？\n\n此SEG 判定為 Category 2（有 66% 的最高機率落在此區間），等於做出了「暴露安全、無須立即停工改善」的結論。 然而，仍需注意做出錯誤決策的機率 (誤判為安全而卻超標風險)是多少？",
+    "text": "Case 3.2 案例演練\n\nQ：數據顯示與判讀？\n\n\n根據此概似機率決策圖(Likelihood decision chart), 以下哪個陳述是對的？\n\n66% 的暴露值介於OEL的10% ~50%？\n有66% 機率，暴露值的95%ile介於OEL的10% ~50%？\n\n此SEG 判定為 Category 2（有 66% 的最高機率落在此區間），等於做出了「暴露安全、無須立即停工改善」的結論。 然而，仍需注意做出錯誤決策的機率 (誤判為安全而卻超標風險)是多少？",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4617,7 +4620,7 @@
     "href": "EAD.html#case-3.3-案例演練",
     "title": "Exposure Risk Decisions",
     "section": "Case 3.3 案例演練",
-    "text": "Case 3.3 案例演練\n該相信軟體的基本設置？(當GSD大時)\n\nOEL = 1 ug/m3, X={0.25, 0.03, 0.02, 1.1, 0.14, 0.01 }\n請做BDA與專業建議",
+    "text": "Case 3.3 案例演練\n\n該相信軟體的基本設置？(當GSD大時)\n\nOEL = 1 ug/m3, X={0.25, 0.03, 0.02, 1.1, 0.14, 0.01 }\n請做BDA與專業建議",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4627,7 +4630,7 @@
     "href": "EAD.html#小結-1",
     "title": "Exposure Risk Decisions",
     "section": "3.1.2 小結",
-    "text": "3.1.2 小結\n\n別單一依賴 BDA，將其與現有的其他統計工具搭配使用。\n在進行EA時，應同步驗證：\n\n適配度與檢定：驗證對數常態分布的假設，避免模型失真。\n敘述統計量。\n合規統計：95%ile與不確定性上限 (UCL)。\n\n得出結果後，自問(確保決策的科學性與合理性)：\n\nQ1：「BDA 圖是否合理解釋數據？」\nQ2：「哪一種解釋最可能是正確的？是 BDA 或現有的數據分析工具（傳統統計）？」\n\n\n第3章第1節結束",
+    "text": "3.1.2 小結\n\n別單一依賴 BDA，將其與現有的其他統計工具搭配使用。\n在進行EA時，應同步驗證：\n\n適配度與檢定：驗證對數常態分布的假設，避免模型失真。\n敘述統計量。\n合規統計：95%ile與不確定性上限 (UCL)。\n\n得出結果後，自問(確保決策的科學性與合理性)：\n\nQ1：「BDA 圖是否合理解釋數據？」\nQ2：「哪一種解釋最可能是正確的？是 BDA 或現有的數據分析工具（傳統統計）？」\n\n\n\n第3章第1節結束",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4657,7 +4660,7 @@
     "href": "EAD.html#tool-2seg-中不同勞工之間的暴露變異度有多大",
     "title": "Exposure Risk Decisions",
     "section": "3.2.2 Tool 2：SEG 中不同勞工之間的暴露變異度有多大？",
-    "text": "3.2.2 Tool 2：SEG 中不同勞工之間的暴露變異度有多大？\n(略，如果有時間)",
+    "text": "3.2.2 Tool 2：SEG 中不同勞工之間的暴露變異度有多大？\n\n(略，如果有時間)",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -4667,7 +4670,7 @@
     "href": "EAD.html#tool-3干預措施是否有效segs間是否有顯著差異",
     "title": "Exposure Risk Decisions",
     "section": "3.2.3 Tool 3：干預措施是否有效？SEGs間是否有顯著差異？",
-    "text": "3.2.3 Tool 3：干預措施是否有效？SEGs間是否有顯著差異？\n(略，如果有時間)",
+    "text": "3.2.3 Tool 3：干預措施是否有效？SEGs間是否有顯著差異？\n\n(略，如果有時間)",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -5112,7 +5115,7 @@
     "href": "EAD.html#ihda-軟體介紹",
     "title": "Exposure Risk Decisions",
     "section": "3.1 IHDA 軟體介紹",
-    "text": "3.1 IHDA 軟體介紹\n3.1.1 資料分析與解釋\n步驟\n\n\n\n\n\n\n\n\n收集或提取數據\n輸入程式與執行\n評估適配度\n評估敘述與合規統計量\n評估貝氏決策分析圖\n指定管理分級與確定性水準\n記錄分析與建議",
+    "text": "3.1 IHDA 軟體介紹\n\n3.1.1 資料分析與解釋\n\n步驟\n\n\n\n\n\n\n\n\n收集或提取數據\n輸入程式與執行\n評估適配度\n評估敘述與合規統計量\n評估貝氏決策分析圖\n指定管理分級與確定性水準\n記錄分析與建議",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -5122,7 +5125,7 @@
     "href": "EAD.html#ihstat_bayes-介紹",
     "title": "Exposure Risk Decisions",
     "section": "3.3 IHSTAT_Bayes 介紹",
-    "text": "3.3 IHSTAT_Bayes 介紹\n(略)",
+    "text": "3.3 IHSTAT_Bayes 介紹\n\n(略)",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -5179,7 +5182,7 @@
     "href": "EAD.html#好的暴露風險管理策略-1",
     "title": "Exposure Risk Decisions",
     "section": "1.1 好的暴露風險管理策略？",
-    "text": "1.1 好的暴露風險管理策略？\n\n克服判斷偏誤與暴露變異性 - 勞工每天的暴露濃度具有高度的變異性。\n在實務上，我們通常只能採樣到極少數的工作日（例如在每年 250 個工作天中僅採樣 5 天，只看見 2% 的真實暴露情況），這使得掌握整體暴露實態變得非常困難。\n研究顯示，如果僅依賴直覺來解釋這些少量的監測數據，專業人員的判斷往往是不準確的，且通常帶有「低估風險」的偏誤。\n然而，只要提供簡單的統計學訓練，就能大幅提升判斷的準確度並消除這些偏誤。",
+    "text": "1.1 好的暴露風險管理策略？\n\n\n克服判斷偏誤與暴露變異性 - 勞工每天的暴露濃度具有高度的變異性。\n在實務上，我們通常只能採樣到極少數的工作日（例如在每年 250 個工作天中僅採樣 5 天，只看見 2% 的真實暴露情況），這使得掌握整體暴露實態變得非常困難。\n研究顯示，如果僅依賴直覺來解釋這些少量的監測數據，專業人員的判斷往往是不準確的，且通常帶有「低估風險」的偏誤。\n然而，只要提供簡單的統計學訓練，就能大幅提升判斷的準確度並消除這些偏誤。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -5189,7 +5192,7 @@
     "href": "EAD.html#決策統計量-decision-statistic-續-2",
     "title": "Exposure Risk Decisions",
     "section": "1.2 決策統計量 (Decision Statistic) (續)",
-    "text": "1.2 決策統計量 (Decision Statistic) (續)\nQ：什麼是 \\(X_{95}\\)上限容忍極限 (UTL)？為何不用\\(X_{95}\\)直接與OEL比較即可？\n\n因為「點估計」沒有考慮「抽樣誤差」，當樣本數很少時，點估計的信心很低，需要用 UTL（上限） 來「補償」不確定性。\n\n\n如果 UTL &lt; OEL：有 95% 信心說真正的 95th 百分位數低於 OEL（✅ 可接受）\n如果 UTL &gt; OEL，但 \\(X_{95}\\) 點估計 &lt; OEL：「可能過關，但信心不足」，屬於 中或低度信心，需要更多數據或暫時控管",
+    "text": "1.2 決策統計量 (Decision Statistic) (續)\n\nQ：什麼是 X_{95}上限容忍極限 (UTL)？為何不用X_{95}直接與OEL比較即可？\n\n因為「點估計」沒有考慮「抽樣誤差」，當樣本數很少時，點估計的信心很低，需要用 UTL（上限） 來「補償」不確定性。\n\n\n\n如果 UTL &lt; OEL：有 95% 信心說真正的 95th 百分位數低於 OEL（✅ 可接受）\n如果 UTL &gt; OEL，但 X_{95} 點估計 &lt; OEL：「可能過關，但信心不足」，屬於 中或低度信心，需要更多數據或暫時控管",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -5199,7 +5202,7 @@
     "href": "EAD.html#決策統計量-decision-statistic-續-3",
     "title": "Exposure Risk Decisions",
     "section": "1.2 決策統計量 (Decision Statistic) (續)",
-    "text": "1.2 決策統計量 (Decision Statistic) (續)\n\n\\(X_{95}\\)（點估計）→ 決定「最終評級」，判斷落在 Category 0~4。\n\\(X_{95}\\) UCL / UTL → 決定「確定性水準」(需要 UTL 來抓出「最壞情況的邊界」)\n\nHigh certainty：若 UCL 落在同一類別內。Medium certainty：若 UCL 僅高出 1 個類別。Low certainty：若 UCL 高出 2 個（含）以上類別。",
+    "text": "1.2 決策統計量 (Decision Statistic) (續)\n\n\nX_{95}（點估計）→ 決定「最終評級」，判斷落在 Category 0~4。\nX_{95} UCL / UTL → 決定「確定性水準」(需要 UTL 來抓出「最壞情況的邊界」)\n\nHigh certainty：若 UCL 落在同一類別內。Medium certainty：若 UCL 僅高出 1 個類別。Low certainty：若 UCL 高出 2 個（含）以上類別。",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -5259,7 +5262,7 @@
     "href": "EAD.html#解釋暴露監測數據的經驗法則-1",
     "title": "Exposure Risk Decisions",
     "section": "1.15 解釋暴露監測數據的經驗法則",
-    "text": "1.15 解釋暴露監測數據的經驗法則\n\n還是使用統計工具，比較好又方便可靠。\n第 1 章結束",
+    "text": "1.15 解釋暴露監測數據的經驗法則\n\n\n還是使用統計工具，比較好又方便可靠。\n\n\n第 1 章結束",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -5299,7 +5302,7 @@
     "href": "EAD.html#case2.3-案例演練-1",
     "title": "Exposure Risk Decisions",
     "section": "Case2.3 案例演練",
-    "text": "Case2.3 案例演練\nRPE選擇？",
+    "text": "Case2.3 案例演練\n\nRPE選擇？",
     "crumbs": [
       "EAD_AIHA"
     ]
@@ -5503,5 +5506,12 @@
     "crumbs": [
       "先期暴露風險評估技術手冊"
     ]
+  },
+  {
+    "objectID": "indexmsho.html",
+    "href": "indexmsho.html",
+    "title": "news",
+    "section": "",
+    "text": "115.03.01 美國OSHA官方公告-鋰離子電池危害評估與控制\n\n\n115.02.26 一名工人因接觸有毒膠水死亡，維修公司被罰款40萬英鎊\n\n\n115.02.26 鋰電池危害辨識、評估與控制 (含緊急應變) 建議\n\n\n114.12.07 職安法修正(114.12.19 ，施行日期: 由行政院定之)\n\n\n\n職安法罰則比較(新修）\n\n\n\n\n\n\n Back to top"
   }
 ]
